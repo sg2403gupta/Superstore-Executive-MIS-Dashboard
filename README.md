@@ -10,7 +10,8 @@ This dashboard converts transactional sales data into actionable business insigh
 
 ## Dashboard Preview
 
-![Superstore Executive MIS Dashboard](Screenshot%202026-12-18%20203700.webp)
+![Superstore Executive MIS Dashboard](![Uploading Dashboard-Preview.png…]()
+)
 
 ## Dataset Overview
 
