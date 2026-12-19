@@ -176,7 +176,7 @@ The recommendations are based on historical associations in a sample dataset; th
 | `Pivot 4` | Profit by region and customer segment. |
 | `Pivot 5` | Discount tier analysis and profit margins. |
 | `Pivot6` | Sales by customer segment. |
-| `Sample - Superstore (Recovered)` | Prepared transactional dataset. |
+| `Sample - Superstore Cleaned` | Prepared transactional dataset. |
 
 ## How to Use
 
